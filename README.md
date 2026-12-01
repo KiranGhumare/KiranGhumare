@@ -1,16 +1,26 @@
-## Hi there 👋
+Hi, I'm Kiran 👋
 
-<!--
-**KiranGhumare/KiranGhumare** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work at the intersection of systems and machine learning, with a focus on inference: making models and data-heavy workloads run fast on real hardware. I like going down to the GPU, scheduler and memory level, measuring everything, and writing up what actually worked (and what didn't).
 
-Here are some ideas to get you started:
+🎓 Graduating 2027 · 🔍 Looking for full-time ML systems / inference / systems engineering roles starting June 2027
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚧 Currently building
+
+INFERENCE_PROJECT_NAME: one line on what it does, e.g. "an LLM inference engine in C++/CUDA with KV caching and continuous batching, benchmarked against llama.cpp"
+
+⚙️ Systems & GPU
+flash-pg: PostgreSQL 18 extension that runs grouped aggregation on NVIDIA GPUs (CUDA/CUB, custom planner hooks). Up to 3.25× faster than serial PostgreSQL on TPC-H SF5 (A100), validated against a CPU oracle across 72 fixtures.
+fiber-scheduler: userspace M:N fiber scheduler in C++ with cooperative + signal-based preemptive scheduling and work stealing.
+🤖 ML & AI
+cloud-cost-analyzer: multi-agent system (LangGraph + Claude) that analyzes AWS telemetry and recommends cost reductions.
+EduRAG: multimodal retrieval-augmented QA over PDFs, videos and diagrams.
+bearing-rul-ieee-phm2012: remaining-useful-life prediction for bearings from vibration signals (signal processing, PCA health indicator, degradation modeling).
+🛠️ Tools I use
+
+Languages: C, C++, CUDA, Python, SQL
+Systems: Linux, PostgreSQL internals, CUB, profiling & benchmarking
+ML: PyTorch, scikit-learn, XGBoost, LangGraph, RAG pipelines
+
+📫 Reach me
+
+[LinkedIn](https://www.linkedin.com/in/kiran-ghumare-a48833190/) · [Email](kg4021@nyu.edu)
