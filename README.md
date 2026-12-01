@@ -2,7 +2,7 @@
 
 I work at the intersection of **systems and machine learning**, with a focus on **inference**: making models and data-heavy workloads run fast on real hardware. I like going down to the GPU, scheduler and memory level, measuring everything, and writing up what actually worked (and what didn't).
 
-🎓 Graduating 2027 · 🔍 Looking for full-time **ML systems / inference / systems engineering** roles starting June 2027
+🎓 Graduating May 2027 from NYU · 🔍 Looking for full-time **ML systems / inference / systems engineering** roles starting June 2027
 
 ---
 
