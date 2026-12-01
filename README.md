@@ -7,15 +7,15 @@ I work at the intersection of **systems and machine learning**, with a focus on 
 ---
 
 ### 🚧 Currently building
-**[INFERENCE_PROJECT_NAME](https://github.com/KiranGhumare/INFERENCE_REPO)**: _one line on what it does, e.g. "an LLM inference engine in C++/CUDA with KV caching and continuous batching, benchmarked against llama.cpp"_
+**[INFERENCE_PROJECT_NAME](https://github.com/KiranGhumare/INFERENCE_REPO)**:A mini LLM inference server built from scratch: model loading, KV-cache management, request batching and token streaming over an HTTP API (in progress).
 
 ### ⚙️ Systems & GPU
-- **[flash-pg](https://github.com/KiranGhumare/flash-pg)**: PostgreSQL 18 extension that runs grouped aggregation on NVIDIA GPUs (CUDA/CUB, custom planner hooks). Up to **3.25× faster** than serial PostgreSQL on TPC-H SF5 (A100), validated against a CPU oracle across 72 fixtures.
+- **[flash-pg](https://github.com/KiranGhumare/flash-pg)**: PostgreSQL 18 extension that runs grouped aggregation and CUDA batched joins on NVIDIA GPUs (CUDA/CUB, custom planner hooks). Up to **3.25× faster** than serial PostgreSQL on TPC-H SF5 (A100), validated against a CPU oracle across 72 fixtures.
 - **[fiber-scheduler](https://github.com/KiranGhumare/fiber-scheduler)**: userspace M:N fiber scheduler in C++ with cooperative + signal-based preemptive scheduling and work stealing.
 
 ### 🤖 ML & AI
 - **[cloud-cost-analyzer](https://github.com/KiranGhumare/cloud-cost-analyzer)**: multi-agent system (LangGraph + Claude) that analyzes AWS telemetry and recommends cost reductions.
-- **[EduRAG](https://github.com/KiranGhumare/EduRAG)**: multimodal retrieval-augmented QA over PDFs, videos and diagrams.
+- **[EduRAG](https://github.com/KiranGhumare/EduRAG)**: multimodal retrieval-augmented QA over PDFs and diagrams.
 - **[bearing-rul-ieee-phm2012](https://github.com/KiranGhumare/bearing-rul-ieee-phm2012)**: remaining-useful-life prediction for bearings from vibration signals (signal processing, PCA health indicator, degradation modeling).
 
 ---
