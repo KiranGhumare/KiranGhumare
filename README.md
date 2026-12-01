@@ -7,7 +7,7 @@ I work at the intersection of **systems and machine learning**, with a focus on 
 ---
 
 ### 🚧 Currently building
-**[INFERENCE_PROJECT_NAME](https://github.com/KiranGhumare/INFERENCE_REPO)**:A mini LLM inference server built from scratch: model loading, KV-cache management, request batching and token streaming over an HTTP API (in progress).
+**[minfer](https://github.com/KiranGhumare/minfer)**: A mini LLM inference server built from scratch: model loading, KV-cache management, request batching and token streaming over an HTTP API (in progress).
 
 ### ⚙️ Systems & GPU
 - **[flash-pg](https://github.com/KiranGhumare/flash-pg)**: PostgreSQL 18 extension that runs grouped aggregation and CUDA batched joins on NVIDIA GPUs (CUDA/CUB, custom planner hooks). Up to **3.25× faster** than serial PostgreSQL on TPC-H SF5 (A100), validated against a CPU oracle across 72 fixtures.
